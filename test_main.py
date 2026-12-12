@@ -35,7 +35,7 @@ for token in ("saffron", "jasmine", "amberwood", "ambergris", "fir balsam",
     assert token in TEXT, token
 # substitution probe: with the weighing clause removed the recipe must fail
 # the gram check, i.e. the claim depends on the named unit, not on numbers alone
-assert "0.01g scale" in TEXT and "resetting to zero between" in TEXT
+assert "0.01g scale" in TEXT and "tare again between additions" in TEXT
 
 out = pathlib.Path("/output/entry.txt")
 subprocess.run([sys.executable, "-B", str(REPO / "main.py")], check=True)
